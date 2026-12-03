@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 112" role="img" aria-labelledby="title desc">
+  <title id="title">Lat War Group of Companies</title>
+  <desc id="desc">A red circular emblem with a white Lat War monogram beside the Lat War Group of Companies wordmark.</desc>
+  <circle cx="56" cy="56" r="50" fill="#e52346" stroke="#ffffff" stroke-width="3"/>
+  <circle cx="56" cy="56" r="45.5" fill="none" stroke="#ffffff" stroke-width="1.2" opacity="0.95"/>
+  <g fill="none" stroke="#ffffff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M31 24v51c0 7 5 12 12 12h24"/>
+    <path d="M38 21v47c0 4 3 7 7 7"/>
+    <path d="M45 19v40c0 3 2 5 5 5"/>
+    <path d="M52 39l8 22 8-16 8 16 8-22"/>
+    <path d="M55 68h30"/>
+    <path d="M57 75h27"/>
+  </g>
+  <text x="125" y="53" fill="#fffaf3" font-family="Georgia, 'Times New Roman', serif" font-size="29" letter-spacing="3.5">LAT WAR</text>
+  <text x="128" y="77" fill="#dce8dd" font-family="Georgia, 'Times New Roman', serif" font-size="10.5" letter-spacing="2.25">GROUP OF COMPANIES</text>
+</svg>
